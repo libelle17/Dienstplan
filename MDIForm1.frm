@@ -599,7 +599,7 @@ Private Sub Befehl(Bef$, Optional Bef2$)
   Ctrl.Height = .CellHeight  'minus 10 so that grid lines
   On Error GoTo fehler
 '  Ctrl.Width = .CellWidth  '  will not be overwritten
-  Ctrl.Left = .CellLeft + .CellWidth + .Left
+  Ctrl.left = .CellLeft + .CellWidth + .left
   Ctrl.Top = .CellTop + .Top - 10
   DoNotChange = True
   Ctrl.Caption = Bef
@@ -611,7 +611,7 @@ Private Sub Befehl(Bef$, Optional Bef2$)
    Ctrl.Height = .CellHeight  'minus 10 so that grid lines
    On Error GoTo fehler
 '  Ctrl.Width = .CellWidth  '  will not be overwritten
-   Ctrl.Left = .CellLeft + .CellWidth + .Left + Me.Command1.Width
+   Ctrl.left = .CellLeft + .CellWidth + .left + Me.Command1.Width
    Ctrl.Top = .CellTop + .Top - 10
    DoNotChange = True
    Ctrl.Caption = Bef2
@@ -621,7 +621,7 @@ Private Sub Befehl(Bef$, Optional Bef2$)
  End With
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Befehl/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Befehl/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde (Me)
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -641,7 +641,7 @@ Private Sub Cb1_Click()
  If obdebug Then Debug.Print "cb1_click("
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Cb1_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Cb1_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde (Me)
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -668,7 +668,7 @@ Private Sub Cb1_KeyDown(KeyCode As Integer, Shift As Integer)
  End If
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Cb1_KeyDown/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Cb1_KeyDown/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde (Me)
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -799,7 +799,7 @@ Function maAusWahl%(Persnr&, Kuerzel$, Titel$, Optional aus As Date, Optional Na
  End If ' LenB(marb) <> 0 Then
  Exit Function
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in maAusWahl/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in maAusWahl/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde (Me)
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -864,9 +864,9 @@ Sub tuAusgeben(Optional nurU% = False) ' nur Urlaub
 '    Call ar.Open("SELECT * FROM `" & tbm(tbar) & "` WHERE zusatz = 0", dbv.wCn, adOpenStatic, adLockOptimistic)
     myFrag ar, "SELECT * FROM `" & tbm(tbar) & "` WHERE zusatz = 0", adOpenStatic, dbv.wCn, adLockOptimistic
     If Not ar.BOF Then
-     Print #323, vbCrLf & "<span style='background:#FFCC99'><B>Dienstplanarten</B>:</span>" & vbCrLf & "ArtNr" & Chr(9) & Left("Erklärung" & Space(22), 22) & Chr(9) & "Stunden"
+     Print #323, vbCrLf & "<span style='background:#FFCC99'><B>Dienstplanarten</B>:</span>" & vbCrLf & "ArtNr" & Chr(9) & left("Erklärung" & Space(22), 22) & Chr(9) & "Stunden"
      Do While Not ar.EOF
-      Print #323, ar!artnr & Chr(9) & Left(ar!erkl & Space(22), 22) & Chr(9) & ar!Stdn
+      Print #323, ar!artnr & Chr(9) & left(ar!erkl & Space(22), 22) & Chr(9) & ar!Stdn
       ar.Move 1
      Loop
     End If ' Not ar.BOF Then
@@ -895,7 +895,7 @@ Sub tuAusgeben(Optional nurU% = False) ' nur Urlaub
  End If ' maAusWahl(Persnr, Kuerzel, Titel, aus, Nachname, Vorname) Then
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in DatenAusgeben_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in DatenAusgeben_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde (Me)
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -1116,7 +1116,7 @@ fehler:
   dbv.wCn.Open
   Resume
  End If
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in GesBilanz/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in GesBilanz/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde Me
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -1194,19 +1194,33 @@ Function SQLBilanz(ByVal Persnr&) As Boolean
  sql = sql & "WHERE DATE_FORMAT(tag,'%m%d')='1231' OR tag=bis" & vbLf
  altTO = dbv.wCn.CommandTimeout
  dbv.wCn.CommandTimeout = 600
- dbv.wCn.BeginTrans: obTrans = True
+' dbv.wCn.BeginTrans: obTrans = True ' Fehler bei tn
+ dbv.wCn.Execute ("START TRANSACTION")
+ obTrans = True
  dbv.wCn.Execute "DELETE FROM `" & tbm(tbbi) & "`" & IIf(Persnr, " WHERE persnr = " & Persnr, ""), rAF
  dbv.wCn.Execute sql, rAF
- dbv.wCn.CommitTrans: obTrans = False
+' dbv.wCn.CommitTrans: obTrans = False
+ dbv.wCn.Execute ("COMMIT")
+ obTrans = False
  dbv.wCn.CommandTimeout = altTO
  syscmd 5
  SQLBilanz = True
  Exit Function
 fehler:
- If obTrans Then dbv.wCn.RollbackTrans ' alte Bilanzen bleiben erhalten
- If altTO Then dbv.wCn.CommandTimeout = altTO
  syscmd 5
- MsgBox "FNr: " + CStr(Err.Number) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbExclamation, "Aufgefangener Fehler in SQLBilanz(" & Persnr & ")/" + App.Path
+ If Err.Number = -2147467259 And InStr(Err.Description, "Lost connection") <> 0 Then
+  dbv.wCn.Close
+  dbv.wCn.Open
+  Resume
+ End If
+' If obTrans Then dbv.wCn.RollbackTrans ' alte Bilanzen bleiben erhalten
+ If obTrans Then dbv.wCn.Execute "ROLLBACK"
+ If altTO Then dbv.wCn.CommandTimeout = altTO
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SQLBilanz/" + App.Path)
+  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde Me
+  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
+  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
+ End Select
 End Function ' SQLBilanz(Persnr&)
 
 ' Dienstplaneintrag vor dem Speichern bereinigen: Steuerzeichen (< 32, U+0080-U+009F) entfernen, geschützte Leerzeichen
@@ -1258,11 +1272,11 @@ Public Sub GetOpenOffice()
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in GetWord/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in GetWord/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde Me
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -1276,11 +1290,11 @@ Public Sub GetWord()
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in GetWord/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in GetWord/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde Me
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -1351,11 +1365,11 @@ Screen.MousePointer = 0 ' vbDefault
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in getAppl/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in getAppl/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde Me
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -1655,7 +1669,7 @@ w1:
   MsgBox "Fertig mit Neuberechnen"
   Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in NeuBerechnen_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in NeuBerechnen_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2049,7 +2063,7 @@ Private Sub SpuckAus()
  End If ' obSpuck
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SpuckAus/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SpuckAus/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2158,10 +2172,10 @@ anfang:
      If ConstrPos <> 0 Then
       RefPos = InStr(ConstrPos, CtTbl, "REFERENCES")
       TeilS = Mid(CtTbl, RefPos + 12)
-      RefTab(k, DBSp) = Left(TeilS, InStr(TeilS, "`") - 1)
+      RefTab(k, DBSp) = left(TeilS, InStr(TeilS, "`") - 1)
       RefPos = InStr(RefPos, CtTbl, "(")
       TeilS = Mid(CtTbl, RefPos + 2)
-      RefSp(k, DBSp) = Left(TeilS, InStr(TeilS, "`") - 1)
+      RefSp(k, DBSp) = left(TeilS, InStr(TeilS, "`") - 1)
      End If
      SpCm(k, DBSp) = IIf(LenB(rsc!comment) = 0, rsc.Fields(0), rsc!comment)
      rsc.Move 1
@@ -2178,7 +2192,7 @@ anfang:
  dbv.wCn.Execute (doppelteWeg)
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in TabAnalyse/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in TabAnalyse/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2232,7 +2246,7 @@ Dim tA#, tB#, tC#, tD#
     Me.MSH2.Width = (Me.MSH2.Width + 30) + Me.MSH2.CellWidth
    Next i
    Me.MSH2.Col = 1
-   Me.MSH2.Left = Me.Left + Me.Width - Me.MSH2.Width - 400
+   Me.MSH2.left = Me.left + Me.Width - Me.MSH2.Width - 400
    Me.MSH2.Enabled = False
    Me.MSH2.Visible = True
   End If
@@ -2649,7 +2663,7 @@ Next i
       If mitVGF Then .CellForeColor = VGF1
       If aktD = ftag(ftp).Datum Then
        If ftag(ftp).obhalb Then
-        If Left(wp(Wd, 0, i), 1) = "a" Then
+        If left(wp(Wd, 0, i), 1) = "a" Then
          .Text = "hFT"
          Call rsf.Find("artnr = '" & .Text & "'", , adSearchForward, 1)
          If Not rsf.EOF Then
@@ -2777,7 +2791,7 @@ EigFehler:
   Resume
  End If
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MFGRefresh/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MFGRefresh/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2806,7 +2820,7 @@ If obdebug Then Debug.Print "SizeColumns("
     Next c
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SizeColumns/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SizeColumns/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2829,7 +2843,7 @@ For c = 0 To flx.Cols - 1
 Next c
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SizeColumns/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in SizeColumns/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2865,7 +2879,7 @@ Private Function prüfeUser%()
  Usergeprüft = Now
  Exit Function
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in prüfeUser/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in prüfeUser/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -2926,7 +2940,7 @@ Private Sub MFG_Click()
         Next r
   Ctrl.Width = max_wid
  End If
- Ctrl.Left = Me.MFG.CellLeft + Me.MFG.Left
+ Ctrl.left = Me.MFG.CellLeft + Me.MFG.left
  Ctrl.Top = Me.MFG.CellTop + Me.MFG.Top
  DoNotChange = True
  Ctrl.Text = Me.MFG.Text
@@ -2939,7 +2953,7 @@ Private Sub MFG_Click()
  Ctrl.SelStart = Len(Ctrl.Text)
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MFG_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MFG_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3080,7 +3094,7 @@ Public Function Key(KeyCode%, Shift%, frm As Form, Optional Ctrl As Control, Opt
   If MfGTyp = azgar Then
 '   Call Farbauswahl_Click
    Dim obErr%
-   FmCD.Move Me.Command1.Left + Me.Command1.Width + 35, Me.Command1.Top + 600
+   FmCD.Move Me.Command1.left + Me.Command1.Width + 35, Me.Command1.Top + 600
    FmCD.CmDlg.CancelError = True
    On Error Resume Next
    FmCD.CmDlg.Action = 3 'Aufruf des Dialogfensters. Es ist nur noch dieses ansprechbar, bis es mit Abbruch oder OK geschlossen wird.
@@ -3158,7 +3172,7 @@ Public Function Key(KeyCode%, Shift%, frm As Form, Optional Ctrl As Control, Opt
 ' If KeyCode = 34 Then Call doVorwärtsCmd(frm) <- stellt den aktuellen Feldinhalt falsch ein!
  Exit Function
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in key/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in key/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3185,7 +3199,7 @@ Dim SZ$, UZ$, az$ ' Zusatzzeichen für Sendkeys: Umschaltzeichen, Streuerungszeic
   If Not obweiter Then Me.ucMDIKeys.SetFocus
  Exit Function
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in StDirekt/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in StDirekt/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3259,7 +3273,7 @@ Private Function fmtText()
   End If
  Exit Function
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in fmtText/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in fmtText/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3365,7 +3379,7 @@ setfehler:
  Cn.Open
  Resume
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in UrlAnspr/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in UrlAnspr/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3401,7 +3415,7 @@ Else
 '    Debug.Print "Cache MISS: " & Persnr & " / " & akttag
 ' ur.Open "SELECT `" & Left(Format(akttag, "ddd"), 2) & "` ArtVgb,WAZ FROM `" & tbm(tbwp) & "` WHERE ab = (SELECT max(ab) FROM `" & tbm(tbwp) & "` WHERE ab <= " & datform(akttag) & " AND persnr = " & PersNr & ") AND persnr = " & PersNr, dbv.wCn, adOpenStatic, adLockReadOnly
  Dim ur As ADODB.Recordset
- myFrag ur, "SELECT `" & Left(Format(akttag, "ddd"), 2) & "` ArtVgb,WAZ FROM `" & tbm(tbwp) & "` WHERE ab = (SELECT max(ab) FROM `" & tbm(tbwp) & "` WHERE ab <= " & datform(akttag) & " AND ab<>0 AND persnr = " & Persnr & ") AND persnr = " & Persnr, adOpenStatic, dbv.wCn, adLockReadOnly
+ myFrag ur, "SELECT `" & left(Format(akttag, "ddd"), 2) & "` ArtVgb,WAZ FROM `" & tbm(tbwp) & "` WHERE ab = (SELECT max(ab) FROM `" & tbm(tbwp) & "` WHERE ab <= " & datform(akttag) & " AND ab<>0 AND persnr = " & Persnr & ") AND persnr = " & Persnr, adOpenStatic, dbv.wCn, adLockReadOnly
     If ur.BOF Then
         WAZ = 0
     Else
@@ -3507,7 +3521,7 @@ End If
   If urlhaus Then UBilh = UBilh + urlhaus: UBil = UBil + urlhaus / WAZ * 5
  Exit Function
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Einzelbilanz/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Einzelbilanz/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3558,7 +3572,7 @@ Private Sub doChange(Optional obLoe%, Optional Qu$, Optional norefresh As Boolea
     End If ' aCol <> eCol Or aRow <> eRow Then
     If Not obLoe Then
      pos = InStr(Cb1.Text, Chr(9))
-     If pos > 0 Then nText = Left(Cb1.Text, pos - 1) Else nText = Cb1.Text
+     If pos > 0 Then nText = left(Cb1.Text, pos - 1) Else nText = Cb1.Text
      nText = ArtBereinigt(nText)
     End If ' Not obLoe Then
 '    dbv.wCn.Execute ("START TRANSACTION")
@@ -3725,7 +3739,7 @@ bilPSt(jCol - 1) = PSt:  bilNeu(jCol - 1) = False
       sqlwhere = sqlwhere & fmtText()
      Next
      MFG.Col = imCol
-     If Left(sqlwhere, 5) = " AND " Then sqlwhere = Mid(sqlwhere, 5)
+     If left(sqlwhere, 5) = " AND " Then sqlwhere = Mid(sqlwhere, 5)
     If obLoe Then
      On Error Resume Next
      If prüfeUser Then
@@ -3762,7 +3776,7 @@ bilPSt(jCol - 1) = PSt:  bilNeu(jCol - 1) = False
          Erkl1 = Erkl1 & ranz.Fields(i).name & ": " & ranz.Fields(i) & "; "
         Next i
         Dim src$
-        src = ranz.source
+        src = ranz.Source
         MsgBox "Löschvorgang von '" & .Text & "' nicht erfolgreich, da noch " & Erkl0 & " Datensätze:" & vbCrLf & Erkl1 & Erkl1 & "(ermittelt durch: '" & src & "')" & vbCrLf & " in folgender Abhängigkeit: " & vbCrLf & ErrDesc
        End If
       End If ' If Err.Number = 0 ElseIf Err.Number = -2147467259 Then
@@ -3782,7 +3796,7 @@ bilPSt(jCol - 1) = PSt:  bilNeu(jCol - 1) = False
       .Text = Me.Cb1.Text
       pos = InStr(.Text, Chr(9))
       If pos > 0 Then
-       .Text = Left(.Text, pos - 1)
+       .Text = left(.Text, pos - 1)
       End If
      End If
      If .Text <> altText Or LenB(.Text) = 0 Then
@@ -3879,7 +3893,7 @@ Ende:
  Cb1.Visible = False
  Exit Sub
 fehler:
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in doChange/" + App.Path)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in doChange/" + App.Path)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -3991,7 +4005,7 @@ Private Sub MDIForm_Load()
  Set dbv = New DBVerb
  With Me
   .Top = 0
-  .Left = 0
+  .left = 0
   .Height = Screen.Height - 600
   .Width = Screen.Width
   With .ucMDIKeys
@@ -4008,8 +4022,8 @@ Private Sub MDIForm_Load()
   .Visible = True
   .MFG.Top = 400
   .MFG.Height = .Height - .MFG.Top - 1000
-  .MFG.Left = 0
-  .MFG.Width = .Width - .MFG.Left - 200
+  .MFG.left = 0
+  .MFG.Width = .Width - .MFG.left - 200
   .MFG.AllowUserResizing = flexResizeBoth
  End With
  Call TabAnalyse
@@ -4042,8 +4056,8 @@ Private Sub MDIForm_Load()
   Me.Vordergrundfarbe2.Enabled = False
  End If
 ' Me.cnLab.Left = Me.aCtl.Left + Me.aCtl.Width + 50
- Me.aCtl.Left = Me.Width - Me.aCtl.Width
- Me.cnLab.Left = Me.aCtl.Left - Me.cnLab.Width
+ Me.aCtl.left = Me.Width - Me.aCtl.Width
+ Me.cnLab.left = Me.aCtl.left - Me.cnLab.Width
  Me.cnLab.Top = Me.aCtl.Top
  Me.cnLab.Height = Me.aCtl.Height
  Dim D1#, D2#
@@ -4062,7 +4076,7 @@ Private Sub MDIForm_Load()
  
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MDIForm_Load/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in MDIForm_Load/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4127,7 +4141,7 @@ Private Sub Vordergrundfarbe2_Click()
   End If
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Vordergrundfarbe2_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Vordergrundfarbe2_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4153,7 +4167,7 @@ Private Sub Vordergrundfarbe1_Click()
   End If
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Vordergrundfarbe1_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Vordergrundfarbe1_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4180,7 +4194,7 @@ Private Sub Zeilenauswahl_Click()
  End If
  Exit Sub
 fehler:
- Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Zeilenauswahl_Click/" + App.Path)
+ Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description + vbCrLf + "Fehlerposition: " + CStr(FPos), vbAbortRetryIgnore, "Aufgefangener Fehler in Zeilenauswahl_Click/" + App.Path)
   Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
   Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
   Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4347,11 +4361,11 @@ Private Sub DatenbankErstellen_Click()
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in Create/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in Create/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4442,11 +4456,11 @@ dbv.wCn.Execute "INSERT INTO `" & tbm(tbma) & "` (`PersNr`,`Kuerzel`,`Nachname`,
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in Grundausstatt/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in Grundausstatt/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4480,7 +4494,7 @@ Function DtbCreateQueryDef$(QName$, sql$)
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
@@ -4488,7 +4502,7 @@ If InStrB(Err.Description, "gone away") <> 0 Then
  Call DBCnOpen
  Resume
 End If
-Select Case MsgBox("FNr: " & FNr & "ErrNr: " & CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in DtbCreateQueryDef/" + AnwPfad)
+Select Case MsgBox("FNr: " & FNr & "ErrNr: " & CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in DtbCreateQueryDef/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
@@ -4636,11 +4650,11 @@ GoTo dp
 fehler:
  Dim AnwPfad$
 #If VBA6 Then
- AnwPfad = currentDB.name
+ AnwPfad = CurrentDb.name
 #Else
  AnwPfad = App.Path
 #End If
-Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.source), vNS, CStr(Err.source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in MouseMove/" + AnwPfad)
+Select Case MsgBox("FNr: " + CStr(Err.Number) + vbCrLf + "LastDLLError: " + CStr(Err.LastDllError) + vbCrLf + "Source: " + IIf(IsNull(Err.Source), vNS, CStr(Err.Source)) + vbCrLf + "Description: " + Err.Description, vbAbortRetryIgnore, "Aufgefangener Fehler in MouseMove/" + AnwPfad)
  Case vbAbort: Call MsgBox("Höre auf"): ProgEnde
  Case vbRetry: Call MsgBox("Versuche nochmal"): Resume
  Case vbIgnore: Call MsgBox("Setze fort"): Resume Next
