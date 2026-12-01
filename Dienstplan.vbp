@@ -25,6 +25,7 @@ Module=MSendInput; MSendInput.bas
 Module=InsKorrMod; ..\InsKorrMod.bas
 Module=Module1; MachDB.bas
 Module=MachDatenbank; MachDatenbank.bas
+Module=Fehlerbehandlung; ..\Fehlerbehandlung.bas
 IconForm="MDI"
 Startup="MDI"
 HelpFile=""
